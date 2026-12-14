@@ -1,0 +1,98 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Dark top header bar */
+.header {
+  background-color: #2b313a;
+  color: #ffffff;
+  text-align: center;
+  padding: 16px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Light gray background area */
+.page-bg {
+  background-color: #efefef;
+  min-height: calc(100vh - 60px);
+  padding: 35px 15px;
+}
+
+/* Centered white product card */
+.card {
+  width: 310px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Top image area */
+.img-box {
+  background-color: #e4e6e9;
+  padding: 20px;
+  text-align: center;
+}
+
+.img-box img {
+  width: 170px;
+  height: 170px;
+  object-fit: contain;
+}
+
+/* Text and button section */
+.details {
+  padding: 16px;
+}
+
+.details h2 {
+  font-size: 16px;
+  color: #111111;
+  margin-bottom: 6px;
+}
+
+.desc {
+  font-size: 12px;
+  color: #666666;
+  line-height: 1.4;
+  margin-bottom: 12px;
+}
+
+.price {
+  margin-bottom: 14px;
+}
+
+.sale {
+  color: #16803c;
+  font-weight: bold;
+  font-size: 15px;
+  margin-right: 6px;
+}
+
+.mrp {
+  color: #888888;
+  font-size: 13px;
+}
+
+/* Full-width blue button */
+.cart-btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #1976d2;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.cart-btn:hover {
+  background-color: #125aa0;
+}
