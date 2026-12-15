@@ -26,10 +26,17 @@ body {
   margin-bottom: 10px;
 }
 
+.red-text {
+  color: #ff0000;
+  font-weight: bold;
+  font-size: 14px;
+}
+
 /* Home, About, Services, Contact placed below the heading */
 .top-nav {
   display: block;
   margin-left: 10px;
+  margin-top: 10px;
 }
 
 .top-nav a {
